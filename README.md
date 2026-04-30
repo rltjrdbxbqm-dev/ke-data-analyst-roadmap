@@ -5,6 +5,12 @@ Vite, React, TypeScript, Tailwind CSS로 제작했고, GitHub 저장소와 Verce
 
 > 주의: 이 프로젝트에는 실제 한국전력공사 내부 데이터, 고객 정보, 설비 위치, 내부망 정보, 정전 이력 원본, 업체명이 포함된 민감 자료가 들어 있지 않습니다. 모든 내용은 학습과 설명을 위한 가상 데이터 기준입니다.
 
+## 배포된 사이트
+
+- 운영 사이트: https://ke-data-analyst-roadmap.vercel.app
+- GitHub 저장소: https://github.com/rltjrdbxbqm-dev/ke-data-analyst-roadmap
+- 자동 재배포: `main` 브랜치에 push하면 GitHub Actions가 Vercel CLI로 프로덕션 배포를 실행합니다.
+
 ## 사용 기술
 
 - Vite
@@ -32,6 +38,9 @@ ke-data-analyst-roadmap/
 ├─ vercel.json
 ├─ .gitignore
 ├─ README.md
+├─ .github/
+│  └─ workflows/
+│     └─ vercel-deploy.yml
 └─ src/
    ├─ main.tsx
    ├─ App.tsx
